@@ -1,7 +1,7 @@
 window.siteNews = [
   {
     date: "2026-12-17",
-    html: 'Paper on one-step optimality in diffusion-based anomaly detection accepted by ICLR 2027. Congrats to <a href="https://shunsuke.ai/">Shunsuke Sakai</a>.'
+    html: 'Paper on one-step optimality in diffusion-based anomaly detection (<a href="https://openreview.net/pdf?id=KA5Msh8ETw">pdf</a>) accepted by ICLR 2027. Congrats to <a href="https://shunsuke.ai/">Shunsuke Sakai</a>.'
   },
   {
     date: "2026-11-11",
