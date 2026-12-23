@@ -1,5 +1,9 @@
 window.siteNews = [
   {
+    date: "2026-12-22",
+    html: 'Co-organizing the FGVC14 workshop at CVPR 2027.'
+  },
+  {
     date: "2026-12-17",
     html: 'Paper on one-step optimality in diffusion-based anomaly detection (<a href="https://openreview.net/pdf?id=KA5Msh8ETw">pdf</a>) accepted by ICLR 2027. Congrats to <a href="https://shunsuke.ai/">Shunsuke Sakai</a>.'
   },
