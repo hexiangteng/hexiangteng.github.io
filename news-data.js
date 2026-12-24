@@ -17,7 +17,7 @@ window.siteNews = [
   },
   {
     date: "2026-10-14",
-    html: 'Paper on test-time adaptation for zero-shot 3D CT vision-language models (<a href="https://arxiv.org/abs/2607.15556">pdf</a> / <a href="https://github.com/ailarmhz/CARVE">code</a>) accepted by WACV 2027. Congrats to <a href="https://ailarmhz.github.io/">Ailar Mahdizadeh</a>.'
+    html: 'Paper on test-time adaptation for zero-shot 3D CT vision-language models (<a href="https://openaccess.thecvf.com/content/WACV2027/papers/Mahdizadeh_When_Can_Test-Time_Adaptation_Help_Zero-Shot_CT_Vision-Language_Models_WACV_2027_paper.pdf">pdf</a> / <a href="https://github.com/ailarmhz/CARVE">code</a>) accepted by WACV 2027. Congrats to <a href="https://ailarmhz.github.io/">Ailar Mahdizadeh</a>.'
   },
   {
     date: "2026-09-24",
